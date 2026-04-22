@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ZamQuiz</string>
+    <string name="zambia_quiz">Zambia Quiz</string>
+    <string name="hard">Hard</string>
+    <string name="read_questions_aloud">Read questions aloud</string>
+    <string name="geography">Geography</string>
+    <string name="culture">Culture</string>
+    <string name="select_category">SELECT CATEGORY</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="start_quiz">START QUIZ</string>
+    <string name="history">History</string>
+    <string name="q_1_20">Q 1 / 20</string>
+    <string name="score_0">Score: 0</string>
+    <string name="question_appears_here">Question appears here</string>
+    <string name="option_b">Option B</string>
+    <string name="option_c">Option C</string>
+    <string name="option_d">Option D</string>
+    <string name="_30s">30s</string>
+    <string name="next">Next</string>
+    <string name="_127942">🏆</string>
+    <string name="history_easy">History • Easy</string>
+    <string name="_0">0%</string>
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="_0_">0</string>
+    <string name="correct">Correct</string>
+    <string name="exit">Exit</string>
+    <string name="keep_practising">Keep practising!</string>
+    <string name="play_again">Play Again</string>
+    <string name="_0_20">0 / 20</string>
+    <string name="back_to_home">Back to Home</string>
+
+
+</resources>

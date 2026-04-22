@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <item name="btnStart" type="id"/>
+        <item name="txtScore" type="id"/>
+        <item name="questionText" type="id"/>
+        <item name="optionA" type="id"/>
+        <item name="optionB" type="id"/>
+        <item name="optionC" type="id"/>
+        <item name="optionD" type="id"/>
+
+</resources>
